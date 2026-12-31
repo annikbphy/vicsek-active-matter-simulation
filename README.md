@@ -44,9 +44,9 @@ $$\Phi(t) = \frac{1}{N} \left|\sum_{i=1}^{N} \hat{v}_i(t)\right| = \frac{1}{N}\s
 
 ### 1. Spontaneous Symmetry Breaking (Flock Snapshots)
 
-| Initial State (Step 0 — Random) | Final State (Step 1000 — Aligned, $\eta = 0.2$) |
+| Initial State (Step 0 — Random) | Final State (Step 500 — Aligned, $\eta = 0.2$) |
 | :---: | :---: |
-| ![Step 0 Random Flock](Random_State_Initial.png) | ![Step 1000 Aligned Flock](Aligned_state_after_500_steps.png) |
+| ![Step 0 Random Flock](Random_State_Initial.png) | ![Step 500 Aligned Flock](Aligned_state_after_500_steps.png) |
 
 * Starting from uniformly random orientations ($\Phi \approx 0.22$), the particles interact locally and spontaneously break rotational symmetry, locking into a single cohesive flocking direction with no external bias.
 
