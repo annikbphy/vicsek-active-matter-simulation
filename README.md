@@ -35,7 +35,7 @@ $$\Phi(t) = \frac{1}{N} \left|\sum_{i=1}^{N} \hat{v}_i(t)\right| = \frac{1}{N}\s
 | Interaction radius | $R$ | `2.5` |
 | Particle speed | $v$ | `0.5` |
 | Time step | $\Delta t$ | `0.5` |
-| Total steps | $T$ | `1000` |
+| Total steps | $T$ | `500` |
 | Noise sweep | $\eta$ | `0.0` to `6.0` |
 
 ---
