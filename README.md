@@ -42,11 +42,19 @@ $$\Phi(t) = \frac{1}{N} \left|\sum_{i=1}^{N} \hat{v}_i(t)\right| = \frac{1}{N}\s
 
 ## Results
 
-### 1. Alignment Over Time ($\eta = 0.2$)
+### 1. Spontaneous Symmetry Breaking (Flock Snapshots)
+
+| Initial State (Step 0 — Random) | Final State (Step 1000 — Aligned, $\eta = 0.2$) |
+| :---: | :---: |
+| ![Step 0 Random Flock](Random_State_Initial.png) | ![Step 1000 Aligned Flock](Aligned_state_after_500_steps.png) |
+
+* Starting from uniformly random orientations ($\Phi \approx 0.22$), the particles interact locally and spontaneously break rotational symmetry, locking into a single cohesive flocking direction with no external bias.
+
+### 2. Alignment Over Time ($\eta = 0.2$)
 ![Alignment Over Time](alignment_time_graph.png)
 * Starting from random orientations ($\Phi \approx 0.22$), local clusters merge and spontaneously break symmetry over the first ~150–200 time steps, locking into a steady flocking plateau near $\Phi \approx 1.0$.
 
-### 2. Phase Transition Curve ($\Phi$ vs. $\eta$)
+### 3. Phase Transition Curve ($\Phi$ vs. $\eta$)
 ![Phase Transition](phi_vs_eta_graph.png)
 * **Ordered regime ($\eta = 0.0$–$2.0$):** High alignment ($\Phi \approx 1.0$ decaying smoothly as noise increases).
 * **Critical transition ($\eta \approx 2.5$–$3.0$):** Sharp drop in order from $\Phi \approx 0.62$ down to $\Phi \approx 0.26$.
